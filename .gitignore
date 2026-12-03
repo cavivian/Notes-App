@@ -1,0 +1,18 @@
+# dipendenze e build
+node_modules/
+dist/
+linux-desktop/dist/
+*.tsbuildinfo
+.vite/
+
+# backup delle note: sono dati personali, non vanno mai su GitHub
+*backup*.json
+petal-notes-*.json
+blush-notes-*.json
+
+# sistema / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

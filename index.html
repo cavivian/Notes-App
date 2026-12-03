@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>Petal Notes</title>
+    <meta name="theme-color" content="#f7d6dd" />
+    <script>
+      /* Colora la barra del titolo della finestra come la barra laterale (chiara o scura) */
+      (function () {
+        var m = document.querySelector('meta[name=theme-color]');
+        function sync() {
+          var s = document.querySelector('.app-shell');
+          var c = s && s.getAttribute('data-theme') === 'dark' ? '#30232a' : '#f7d6dd';
+          if (m.getAttribute('content') !== c) m.setAttribute('content', c);
+        }
+        new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'], childList: true, subtree: true });
+        document.addEventListener('DOMContentLoaded', sync);
+      })();
+    </script>
+    <meta name="description" content="Petal Notes — built on Replit. Update this description to reflect the app." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Petal Notes" />
+    <meta property="og:description" content="Petal Notes — built on Replit. Update this description to reflect the app." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Petal Notes" />
+    <meta name="twitter:description" content="Petal Notes — built on Replit. Update this description to reflect the app." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
